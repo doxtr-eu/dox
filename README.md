@@ -1,6 +1,6 @@
 # Doxtr Documentation (`dox`)
 
-**Live Documentation Site (HTML + Downloads):** https://doxtr.github.io/dox/
+**Live Documentation Site (HTML + Downloads):** https://doxtr-eu.github.io/dox/
 
 End-user documentation for the **Doxtr** ecosystem, styled with the **Aubergine** theme suite (`doxtr-theme-aubergine`) and built continuously on every push to `main` via GitHub Actions inside the latest released `doxtr/reactor` container (currently `0.1.32`).
 
@@ -8,13 +8,13 @@ End-user documentation for the **Doxtr** ecosystem, styled with the **Aubergine*
 
 All offline editions are built alongside the HTML site and deployed to GitHub Pages:
 
-- **HTML Documentation:** https://doxtr.github.io/dox/
-- **PDF (Light Edition):** https://doxtr.github.io/dox/_static/downloads/doxtr-light.pdf
-- **PDF (Dark Edition):** https://doxtr.github.io/dox/_static/downloads/doxtr-dark.pdf
-- **EPUB3 (Adaptive Auto):** https://doxtr.github.io/dox/_static/downloads/doxtr.epub
-- **EPUB3 (Light Edition):** https://doxtr.github.io/dox/_static/downloads/doxtr-light.epub
-- **EPUB3 (Dark Edition):** https://doxtr.github.io/dox/_static/downloads/doxtr-dark.epub
-- **Artifacts Checksums Manifest:** https://doxtr.github.io/dox/_static/downloads/artifacts.json
+- **HTML Documentation:** https://doxtr-eu.github.io/dox/
+- **PDF (Light Edition):** https://doxtr-eu.github.io/dox/_static/downloads/doxtr-light.pdf
+- **PDF (Dark Edition):** https://doxtr-eu.github.io/dox/_static/downloads/doxtr-dark.pdf
+- **EPUB3 (Adaptive Auto):** https://doxtr-eu.github.io/dox/_static/downloads/doxtr.epub
+- **EPUB3 (Light Edition):** https://doxtr-eu.github.io/dox/_static/downloads/doxtr-light.epub
+- **EPUB3 (Dark Edition):** https://doxtr-eu.github.io/dox/_static/downloads/doxtr-dark.epub
+- **Artifacts Checksums Manifest:** https://doxtr-eu.github.io/dox/_static/downloads/artifacts.json
 
 ## Documentation Structure
 

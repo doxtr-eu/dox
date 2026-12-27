@@ -56,9 +56,9 @@ html_theme = 'doxtr_atlas'
 html_static_path = ['_static']
 html_css_files = ['dox-downloads.css']
 html_theme_options = {
-    'repo_url': 'https://github.com/doxtr/dox',
+    'repo_url': 'https://github.com/doxtr-eu/dox',
     'social_links': [
-        {'name': 'GitHub', 'url': 'https://github.com/doxtr/dox', 'icon': 'github'},
+        {'name': 'GitHub', 'url': 'https://github.com/doxtr-eu/dox', 'icon': 'github'},
     ],
     'navigation_depth': 4,
 }

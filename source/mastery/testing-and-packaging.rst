@@ -52,7 +52,7 @@ For dark-mode PDFs, verify that page 2+ preserve the dark background color
 Visual Verification with ``doxamples`` & ``doxtr preview``
 ==========================================================
 
-The `doxtr/doxamples <https://github.com/doxtr/doxamples>`_ repository is a
+The `doxtr-eu/doxamples <https://github.com/doxtr-eu/doxamples>`_ repository is a
 compact visual showcase exercising every Sphinx and Doxtr extension specifically
 for testing themes side by side. Run ``doxtr preview`` inside
 ``doxtr/reactor:0.1.32`` against ``doxamples``:

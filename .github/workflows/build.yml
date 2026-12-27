@@ -47,7 +47,7 @@ jobs:
         run: |
           TAG="${{ inputs.reactor_tag }}"
           if [ -z "$TAG" ]; then
-            TAG=$(gh api repos/doxtr/reactor/releases/latest --jq '.tag_name' | sed 's/^v//')
+            TAG=$(gh api repos/doxtr-eu/reactor/releases/latest --jq '.tag_name' | sed 's/^v//')
           fi
           if [ -z "$TAG" ]; then
             echo "ERROR: Unable to resolve latest doxtr/reactor release tag" >&2

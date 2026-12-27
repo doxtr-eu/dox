@@ -52,7 +52,7 @@ priority ``900``) applies ``[links].unresolved``:
        and records it in ``slice-report.json``.
    * - ``external``
      - Rewrites links to excluded docs/sections into external hyperlinks joined
-       against ``links.base_url`` (e.g. ``https://doxtr.github.io/dox/``) plus
+       against ``links.base_url`` (e.g. ``https://doxtr-eu.github.io/dox/``) plus
        their ``.html`` path and section anchor.
    * - ``auto_include``
      - Performs breadth-first dependency closure up to ``links.auto_include_depth``

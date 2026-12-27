@@ -137,7 +137,7 @@ Mono** fonts, custom ``pybtex`` styles (``hslu_apa7``, ``hslu_din``,
 ``hslu-frontmatter``, ``hslu-mainmatter``, ``hslu-backmatter``,
 ``hslu-source``, ``hslu-interviews``, ``hslu-abbreviations``, and
 ``hslu-declaration``). See the full Swiss High German reference handbook at
-`doxtr/doxience <https://github.com/doxtr/doxience>`_.
+`doxtr-eu/doxience <https://github.com/doxtr-eu/doxience>`_.
 
 
 Solarized (Color & Typography Showcase)
